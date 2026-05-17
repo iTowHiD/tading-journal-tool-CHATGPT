@@ -1,2 +1,2 @@
-# tading-journal-tool-CHATGPT
+# trading-journal-tool-CHATGPT
 My first trading tool ever.
